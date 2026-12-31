@@ -180,8 +180,10 @@ shinyServer(function(input, output, session) {
             paste0('lassie-sitelist-', Sys.Date(), '.txt')
         },
         content = function(file) {
+            # NB: with row.names = TRUE the header needs col.names = NA,
+            # or it is one field short and every column is mislabelled.
             write.table(selectedSites()$selected_sites, file,
-                quote = FALSE, row.names = TRUE)
+                quote = FALSE, row.names = TRUE, col.names = NA)
         }
     )
 
