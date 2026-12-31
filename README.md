@@ -1,9 +1,11 @@
 # meta-lass
 
 ## From within R:
-1. install.packages(c('devtools', 'shiny', 'markdown'))
+1. install.packages(c('devtools', 'shiny', 'DT', 'markdown'))
 1. devtools::install_github('phraber/lassie')
 1. shiny::runGitHub('meta-lass', 'phraber')
+
+Tested with R 4.3.3 (shiny 1.8.0, DT 0.31) and R 4.6.2 (shiny 1.14.0, DT 0.34.0).
 
 If you should encounter an error, please let me know!
 
