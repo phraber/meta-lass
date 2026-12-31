@@ -1,8 +1,8 @@
-Package: meta-lass
+Package: metalass
 Type: Package
 Title: Shiny Interface to LASSIE
-Version: 0.9
-Date: 2016-03-08
+Version: 0.10
+Date: 2026-12-31
 Authors@R: person("Peter", "Hraber", email="peterhraber@gmail.com", role=c("aut", "cre", "cph"))
 Description: This provides an interactive shiny interface to the LASSIE package.  For weblogo execution to work, you must have a version of the weblogo code in your search path.
 Depends:
@@ -12,6 +12,7 @@ Copyright: Copyright (C) 2016 Peter Hraber
 LazyData: true
 Imports:
     shiny,
+    DT,
     lassie
 Suggests:
     knitr,

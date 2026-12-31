@@ -74,7 +74,7 @@ hr(),
 
                         p(textOutput("nSelectedSites")),
 
-			dataTableOutput("selectedSites"),
+			DT::DTOutput("selectedSites"),
 
 			conditionalPanel("output.selectedSites",
 
